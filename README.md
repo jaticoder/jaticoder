@@ -1,41 +1,43 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=220&section=header&text=JatiDev&fontSize=70&fontColor=ffffff&desc=Solo%20Game%20Developer%20%7C%20Dakora%20Games&descAlignY=62" width="100%" alt="JatiDev banner"/>
+<img src="assets/hero.svg" width="100%" alt="Jati Wisnu, Game Developer">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Wisnu+%F0%9F%91%8B;I+make+games+with+Unity+%26+C%23;Informatics+student+at+Untan" alt="Typing intro"/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-6e40c9?style=for-the-badge&logo=githubpages&logoColor=white)](https://jaticoder.github.io/Portofolio/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello.jatiwisnu@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-e5001c?style=for-the-badge&logo=githubpages&logoColor=white)](https://jaticoder.github.io/Portofolio/)
+[![Instagram](https://img.shields.io/badge/Instagram-0b0b0c?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jatiwisnuu)
+[![itch.io](https://img.shields.io/badge/itch.io-e5001c?style=for-the-badge&logo=itchdotio&logoColor=white)](https://jatiw-studio.itch.io/)
+[![Steam](https://img.shields.io/badge/Steam-0b0b0c?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/advegation)
 
 </div>
 
-## 🚀 About Me
+<img src="assets/about.svg" width="100%" alt="about">
 
-- 🎓 Informatics student at Universitas Tanjungpura, Pontianak
-- 🎮 Solo game developer at **Dakora Games**
-- 🌱 Currently learning web development
-- 🎯 Goal: become a successful game developer and make my parents proud
+### So, who am I?
 
-## 🛠️ Tech Stack
+Hi, I'm Wisnu, a Computer Science student at the Faculty of Engineering, Universitas Tanjungpura, with a big interest in game development. I've been drawn to the world of technology since I was a kid, and my curiosity was never just about how to use things, but about how they actually work.
+
+Besides games, I'm also interested in software engineering, and I've just started learning web development. For my game projects, I use the Unity game engine, with C# as my main programming language.
+
+My goal is to become a successful game developer and make both of my parents proud.
+
+<img src="assets/projects.svg" width="100%" alt="projects">
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=unity,cs,cpp,js,kotlin,nodejs,html,css,androidstudio,vscode,git,github&perline=6" alt="Tech stack"/>
+<a href="https://github.com/jaticoder/OJOL-RUSH"><img src="assets/p-ojol.svg" width="49%" alt="Ojol Rush"></a>
+<a href="https://github.com/jaticoder/Compile-and-Conquer"><img src="assets/p-compile.svg" width="49%" alt="Compile and Conquer"></a>
+<a href="https://github.com/jaticoder/Jadi-Dev"><img src="assets/p-jadidev.svg" width="49%" alt="Jadi Dev"></a>
+<a href="https://github.com/jaticoder/Deep-Warnet"><img src="assets/p-warnet.svg" width="49%" alt="Deep Warnet"></a>
 </div>
 
-## 🕹️ Featured Projects
+<img src="assets/tech-stack.svg" width="100%" alt="tech-stack">
 
-| Project | About |
-| --- | --- |
-| [Compile & Conquer](https://github.com/jaticoder/Compile-and-Conquer) | Defeat pixel-art bosses by writing C++ |
-| [OJOL RUSH](https://github.com/jaticoder/OJOL-RUSH) | My solo game project |
-| [Deep Warnet](https://github.com/jaticoder/Deep-Warnet) | Underground internet café idle tycoon |
-| [Sortcade](https://github.com/jaticoder/Sortcade) | Algorithm visualizer |
-| [Jadi-Dev](https://github.com/jaticoder/Jadi-Dev) | Quiz to find your IT career path |
+<img src="assets/stack.svg" width="100%" alt="stack">
 
-## 🔥 GitHub Streak
+<img src="assets/contact.svg" width="100%" alt="contact">
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=jaticoder&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6e40c9&height=120&section=footer" width="100%" alt="footer"/>
+**Let's build something together.** Open to collaboration.
+
+📫 [hello.jatiwisnu@gmail.com](mailto:hello.jatiwisnu@gmail.com)
+
+</div>
